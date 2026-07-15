@@ -6,7 +6,11 @@
 
 ## 当前内容
 
+当前产品逻辑以 `docs/PRD-logic-revision.md` 为评审入口；原 `多设备去重备份项目PRD.md` 保留作历史参考。
+
 - 产品需求文档 PRD
+- 核心逻辑重构稿：`docs/PRD-logic-revision.md`
+- 文档审计：`docs/audit-2026-07-15.md`
 - 产品功能规格文档：`docs/spec.md`
 - 产品设计文档：`docs/design.md`
 - 开发文档索引：`docs/development/README.md`
@@ -24,7 +28,8 @@
 
 ## 推荐阅读顺序
 
-1. `多设备去重备份项目PRD.md`
-2. `docs/spec.md`
-3. `docs/design.md`
-4. `docs/development/README.md`
+1. `docs/PRD-logic-revision.md`
+2. `docs/audit-2026-07-15.md`
+3. `docs/spec.md`
+4. `docs/design.md`
+5. `docs/development/README.md`
