@@ -8,9 +8,14 @@
 
 当前产品逻辑以 `docs/PRD-logic-revision.md` 为评审入口；原 `多设备去重备份项目PRD.md` 保留作历史参考。
 
+完整开发版本以 `docs/PRD-boundary-decisions.md` 及 `docs/development/*-v2.md` 为实现基线。
+
 - 产品需求文档 PRD
 - 核心逻辑重构稿：`docs/PRD-logic-revision.md`
 - 文档审计：`docs/audit-2026-07-15.md`
+- 产品边界与默认决策：`docs/PRD-boundary-decisions.md`
+- 开发需求规格：`docs/development/requirements.md`
+- 架构、数据、API、状态、安全、测试、路线图与验收：`docs/development/*-v2.md`
 - 产品功能规格文档：`docs/spec.md`
 - 产品设计文档：`docs/design.md`
 - 开发文档索引：`docs/development/README.md`
@@ -28,8 +33,14 @@
 
 ## 推荐阅读顺序
 
-1. `docs/PRD-logic-revision.md`
-2. `docs/audit-2026-07-15.md`
-3. `docs/spec.md`
-4. `docs/design.md`
-5. `docs/development/README.md`
+1. `docs/PRD-boundary-decisions.md`
+2. `docs/PRD-logic-revision.md`
+3. `docs/development/requirements.md`
+4. `docs/development/architecture-v2.md`
+5. `docs/development/data-model-v2.md`
+6. `docs/development/api-contracts-v2.md`
+7. `docs/development/state-machine-v2.md`
+8. `docs/development/security-privacy-v2.md`
+9. `docs/development/test-strategy-v2.md`
+10. `docs/development/roadmap-v2.md`
+11. `docs/development/acceptance-v2.md`
